@@ -1,3 +1,0 @@
-// This is the start of the single responsibility principle file
-console.log('Running 1.single-responsibility-principle.ts');
-// ...existing code...
